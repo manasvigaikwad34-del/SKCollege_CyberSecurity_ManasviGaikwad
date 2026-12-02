@@ -71,7 +71,7 @@ Additional DNS responses with non-zero response codes were observed and recorded
 | Category | Network |
 | Impact | 2 – Medium |
 | Urgency | 3 – Low |
-| Assignment Group | ServiceNow |
+| Assignment Group | Service Desk |
 | Final State | Resolved |
 
 ### Incident Investigation
