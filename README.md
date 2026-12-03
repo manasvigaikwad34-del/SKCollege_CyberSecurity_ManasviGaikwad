@@ -101,4 +101,4 @@ Screenshots of the following activities will be included:
 
 ## 8. Project Demonstration Video
 
-Google Drive Link: To be added after uploading the demonstration video.
+Google Drive Link: https://drive.google.com/file/d/1vBjK1lMeeREoh5K9Z6cS8jo8uhslst0R/view?usp=sharing
